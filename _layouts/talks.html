@@ -11,7 +11,7 @@ layout: default
     {% endif %}
     <div class="hero">
         <div class="talk-intro">
-            <h2 class="hreo_name"><span>{{site.data.settings.TalksPage.name}}</span></h2>
+            <h1 class="hreo_name"><span>{{site.data.settings.TalksPage.name}}</span></h1>
             <div class="hero__subtitle">
                 {{site.data.settings.TalksPage.description}}
             </div>
@@ -87,11 +87,11 @@ layout: default
                                 <img src="{{site.baseurl}}/{{talk.image}}" alt="">
                                 {% endif %}
                             </div>
-                            <h3 class="title">{{talk.title}}</h3>
+                            <h2 class="title">{{talk.title}}</h2>
                             <div>{{talk.content}}</div>
                             {% if talk.talk_url %}
                             <div>
-                                <a target="_blank" style="color: #0c76ce;" href="{{talk.talk_url}}">Article details</a>
+                                <a target="_blank" style="color: #0c76ce; text-decoration: underline;" href="{{talk.talk_url}}">Article details</a>
                             </div>
                             {% endif %}
                         </div>
@@ -127,7 +127,7 @@ layout: default
                         <!-- <a href="">
                             <a href="{{ site.baseurl }}/talk{{ talk.url | downcase | replace: " ", "-" }}" class="article__tag"><h4>{{talk.title}}</h4></a>
                         </a> -->
-                        <span class="article__tag"><h4>{{talk.title}}</h4></span>
+                        <span class="article__tag"><span class="talk-title">{{talk.title}}</span></span>
                         <span><time datetime="{{ talk.date | date_to_xmlschema }}">{% assign date_format =
                                 site.minima.date_format | default: "%B %-d, %Y" %}{{ talk.date | date: '%b %d, %Y'
                                 }}</time>
