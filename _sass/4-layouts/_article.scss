@@ -251,6 +251,35 @@
 }
 
 @media only screen and (max-width: $tablet) {
+  .article-new {
+    .article__wrapper {
+      align-items: flex-start;
+      flex-direction: column;
+
+      .article__content {
+        width: 100%;
+        padding-right: 0;
+        flex-direction: column;
+
+        > a {
+          width: 100%;
+        }
+
+        .article-tags__box {
+          display: flex;
+          flex-wrap: wrap;
+          gap: .5em;
+          white-space: normal;
+        }
+      }
+
+      .article__date {
+        width: auto;
+        margin-top: 1em;
+      }
+    }
+  }
+
   .article .box{
     .article__wrapper {
       flex-direction: column;

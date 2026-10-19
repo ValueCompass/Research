@@ -112,3 +112,17 @@
     }
   }
 }
+
+@media only screen and (max-width: $tablet) {
+  .papers-tags-nav-container {
+    .nav-child-ul {
+      overflow-x: auto;
+      overflow-y: hidden;
+      -webkit-overflow-scrolling: touch;
+
+      li {
+        flex: 0 0 auto;
+      }
+    }
+  }
+}
