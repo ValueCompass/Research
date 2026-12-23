@@ -17,6 +17,14 @@ employees:
     photo: Jing_Yao.png
     position: Researcher
     institution: Microsoft Research Asia
+  - name: Jingwen Wang
+    photo: Jingwen_Wang.png
+    position: Research PM
+    institution: Microsoft Research Asia
+  - name: Yanxuan Wu
+    photo: Yanxuan_Wu.png
+    position: Research PM
+    institution: Microsoft Research Asia
   - name: Beibei Shi
     photo: Beibei_Shi.png
     position: Senior Research  PM
@@ -84,4 +92,8 @@ interns:
     position: UI&UX Designer
     institution: Microsoft Research Asia
     workIntro: Tech Development
+  - name: Yufan Xia
+    photo: Yufan_Xia.png
+    position: Research PM Intern
+    institution: Communication University of China
 ---
